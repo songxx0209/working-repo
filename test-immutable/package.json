@@ -11,7 +11,7 @@
     "js-cookie": "^2.1.1",
     "mockjs": "^1.0.1-beta3",
     "moment": "^2.15.1",
-    "immutable": "v4.0.0-rc.1",
+    "immutable": "v4.3.8",
     "rc-echarts": "^0.3.1",
     "react": "^15.4.2",
     "react-dom": "^15.4.2",
